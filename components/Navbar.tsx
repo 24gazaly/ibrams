@@ -11,12 +11,13 @@ interface NavbarProps {
   categoryLabel?: string;
 }
 
-type NavSectionId = "home" | "works" | "about" | "contact";
+type NavSectionId = "home" | "works" | "about" | "certificates" | "contact";
 
 const NAV_ITEMS: { id: NavSectionId; label: string; href: string }[] = [
   { id: "home", label: "Home", href: "#top" },
   { id: "works", label: "Work", href: "#works" },
   { id: "about", label: "About", href: "#about" },
+  { id: "certificates", label: "Certificates", href: "#certificates" },
   { id: "contact", label: "Contact", href: "#contact" },
 ];
 
@@ -31,7 +32,7 @@ export default function Navbar({
   useEffect(() => {
     if (isCaseStudy) return;
 
-    const sectionIds: NavSectionId[] = ["about", "works", "contact"];
+    const sectionIds: NavSectionId[] = ["about", "works", "certificates", "contact"];
     const sectionEls = sectionIds
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => el !== null);
@@ -150,7 +151,7 @@ export default function Navbar({
                 href={item.href}
                 aria-current={isActive ? "location" : undefined}
                 onClick={(e) => handleNavClick(e, item)}
-                className={`rounded-full px-3.5 sm:px-5 py-1.5 sm:py-2 text-xs leading-none sm:text-sm sm:leading-none font-medium tracking-tight transition-colors duration-200 whitespace-nowrap ${
+                className={`rounded-full px-2.5 sm:px-4 py-1.5 sm:py-2 text-[11px] leading-none sm:text-sm sm:leading-none font-medium tracking-tight transition-colors duration-200 whitespace-nowrap ${
                   isActive
                     ? "bg-white text-[#1a1c1c] shadow-[0_2px_8px_rgba(26,28,28,0.08)]"
                     : "text-[#41484c] hover:text-[#1a1c1c] hover:bg-white/45"
