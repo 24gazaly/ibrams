@@ -30,7 +30,7 @@ export default function Home() {
         <section className="reveal relative pt-20 md:pt-32 pb-24 md:pb-36 grid grid-cols-1 md:grid-cols-12 gap-gutter items-center grid-guide-b">
           <div className="md:col-span-7 flex flex-col items-start gap-8 z-10">
             <span className="font-mono-label text-mono-label text-outline uppercase tracking-widest border border-outline/20 px-3 py-1">
-              Portofolio 2026
+              Portofolio Ibhram
             </span>
             <h1 className="font-display-xl text-5xl sm:text-6xl md:text-display-xl text-on-surface leading-none tracking-tighter">
               Merancang pengalaman digital.<br />
