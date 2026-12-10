@@ -116,30 +116,52 @@ export default function Navbar({
   };
 
   return (
-    <header className="fixed top-4 sm:top-6 inset-x-0 z-50 flex justify-center px-3 pointer-events-none">
-      <nav
-        aria-label="Navigasi utama"
-        className="pointer-events-auto w-max max-w-full rounded-full p-1 sm:p-1.5 bg-[#e6e4e1]/80 backdrop-blur-xl border border-white/75 ring-1 ring-[#1a1c1c]/[0.08] shadow-[0_8px_28px_rgba(26,28,28,0.10)] flex items-center gap-0.5 sm:gap-1"
-      >
-        {NAV_ITEMS.map((item) => {
-          const isActive = activeSection === item.id;
-          return (
-            <a
-              key={item.id}
-              href={item.href}
-              aria-current={isActive ? "location" : undefined}
-              onClick={(e) => handleNavClick(e, item)}
-              className={`rounded-full px-3.5 sm:px-5 py-1.5 sm:py-2 text-xs sm:text-sm font-medium tracking-tight transition-colors duration-200 whitespace-nowrap ${
-                isActive
-                  ? "bg-white text-[#1a1c1c] shadow-[0_2px_8px_rgba(26,28,28,0.08)]"
-                  : "text-[#41484c] hover:text-[#1a1c1c] hover:bg-white/45"
-              }`}
-            >
-              {item.label}
-            </a>
-          );
-        })}
-      </nav>
+    <header className="fixed top-2.5 md:top-5 inset-x-0 z-50 px-3 md:px-gutter pointer-events-none">
+      <div className="max-w-container-max mx-auto flex flex-col md:flex-row items-center md:justify-between lg:grid lg:grid-cols-[1fr_auto_1fr] gap-1.5 md:gap-4">
+        {/* Brand Pill */}
+        <Link
+          href="/"
+          onClick={(e) => {
+            setActiveSection("home");
+            if (window.location.pathname === "/") {
+              e.preventDefault();
+              const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+              window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+              if (window.location.hash) {
+                window.history.replaceState(null, "", window.location.pathname);
+              }
+            }
+          }}
+          className="pointer-events-auto lg:justify-self-start w-max max-w-full rounded-full px-3 md:px-4 py-1 md:py-2 bg-[#e6e4e1]/80 backdrop-blur-xl border border-white/75 ring-1 ring-[#1a1c1c]/[0.08] shadow-[0_8px_28px_rgba(26,28,28,0.10)] text-[11px] leading-none md:text-sm md:leading-none font-headline-md font-semibold tracking-tight text-[#1a1c1c] hover:bg-white/90 transition-colors truncate"
+        >
+          Portofolio Alghazaly Ibhram Santoso
+        </Link>
+
+        {/* Center Floating Pill Nav */}
+        <nav
+          aria-label="Navigasi utama"
+          className="pointer-events-auto lg:justify-self-center w-max max-w-full rounded-full p-1 sm:p-1.5 bg-[#e6e4e1]/80 backdrop-blur-xl border border-white/75 ring-1 ring-[#1a1c1c]/[0.08] shadow-[0_8px_28px_rgba(26,28,28,0.10)] flex items-center gap-0.5 sm:gap-1"
+        >
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={item.href}
+                aria-current={isActive ? "location" : undefined}
+                onClick={(e) => handleNavClick(e, item)}
+                className={`rounded-full px-3.5 sm:px-5 py-1.5 sm:py-2 text-xs leading-none sm:text-sm sm:leading-none font-medium tracking-tight transition-colors duration-200 whitespace-nowrap ${
+                  isActive
+                    ? "bg-white text-[#1a1c1c] shadow-[0_2px_8px_rgba(26,28,28,0.08)]"
+                    : "text-[#41484c] hover:text-[#1a1c1c] hover:bg-white/45"
+                }`}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+        </nav>
+      </div>
     </header>
   );
 }
