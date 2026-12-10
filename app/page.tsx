@@ -152,36 +152,65 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Project 02: SmartUMKM */}
-            <div className="reveal grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+            {/* Project 02: RESQ.ID */}
+            <article className="reveal grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
               <div className="md:col-span-4 flex flex-col items-start mb-8 md:mb-0">
                 <span className="font-mono-label text-mono-label text-outline mb-4 border-b border-outline/20 pb-2 w-full">
-                  02 — UI/UX &amp; Frontend
+                  02 — UI/UX Design · Decision Support
                 </span>
-                <h3 className="font-headline-md text-headline-md text-on-surface mb-4">SmartUMKM</h3>
+                <h3 className="font-headline-md text-headline-md text-on-surface mb-4">RESQ.ID</h3>
                 <p className="font-body-md text-body-md text-on-surface-variant mb-8">
-                  Platform komprehensif yang menghubungkan pelaku UMKM dengan perangkat digital. Membangun arsitektur
-                  frontend responsif dengan pola desain yang ramah pengguna.
+                  Platform pendukung pengambilan keputusan dalam situasi bencana yang membantu pengguna memahami kondisi
+                  darurat, menentukan prioritas tindakan, dan mengakses rute evakuasi aman.
                 </p>
                 <Link
-                  className="inline-flex items-center gap-2 text-on-surface font-label-caps text-label-caps uppercase hover:text-primary transition-colors border-b border-on-surface pb-1"
-                  href="/smart-umkm"
+                  className="inline-flex items-center gap-2 text-on-surface font-label-caps text-label-caps uppercase hover:text-[#8B1E2D] transition-colors border-b border-on-surface hover:border-[#8B1E2D] pb-1"
+                  href="/resq-id"
                 >
-                  Lihat Proyek <ArrowRight className="w-4 h-4" />
+                  Baca Studi Kasus <span className="sr-only">RESQ.ID</span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
               <div className="md:col-span-7 md:col-start-6">
-                <div className="border border-outline/20 p-2 bg-surface">
-                  <Image
-                    className="w-full h-auto object-contain rounded hover:scale-[1.01] transition-transform duration-500"
-                    alt="Antarmuka platform SmartUMKM"
-                    src="/image/smart_umkm_final.png"
-                    width={1000}
-                    height={600}
+                <div className="relative border border-outline/20 bg-surface p-6 md:p-10 overflow-hidden flex justify-center items-center">
+                  <div
+                    className="absolute inset-x-0 bottom-0 h-1.5 bg-gradient-to-r from-[#60241E] via-[#8B1E2D] to-[#B34A44]"
+                    aria-hidden="true"
                   />
+                  <div
+                    className="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-[#8B1E2D]/5 pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <div className="relative z-10 flex flex-col sm:flex-row items-center gap-6 md:gap-8 w-full justify-center">
+                    <div className="w-52 sm:w-56 md:w-60 rounded-[2rem] border-[6px] border-[#1a1c1c] bg-[#1a1c1c] p-1 shadow-2xl">
+                      <div className="overflow-hidden rounded-[1.55rem]">
+                        <Image
+                          className="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500"
+                          alt="Tampilan Beranda aplikasi mobile RESQ.ID yang menampilkan peringatan banjir, aksi cepat, dan navigasi evakuasi"
+                          src="/image/resq-id/home-screen.jpg"
+                          width={440}
+                          height={956}
+                        />
+                      </div>
+                    </div>
+                    <div className="hidden lg:flex flex-col gap-3 max-w-[200px]">
+                      <span className="font-mono-label text-[11px] uppercase tracking-widest text-[#8B1E2D] border border-[#8B1E2D]/25 bg-[#8B1E2D]/5 px-2.5 py-1 w-max">
+                        Disaster Decision Support
+                      </span>
+                      <p className="text-sm text-on-surface-variant leading-relaxed">
+                        Peringatan darurat real-time, panduan prioritas adaptif, peta evakuasi, dan check-in keluarga
+                        dalam satu alur cepat.
+                      </p>
+                      <div className="flex items-center gap-2 pt-1" aria-label="Palet warna utama RESQ.ID">
+                        <span className="w-4 h-4 rounded-full bg-[#60241E] border border-outline/20" title="#60241E" />
+                        <span className="w-4 h-4 rounded-full bg-[#8B1E2D] border border-outline/20" title="#8B1E2D" />
+                        <span className="w-4 h-4 rounded-full bg-[#B34A44] border border-outline/20" title="#B34A44" />
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
         </section>
 

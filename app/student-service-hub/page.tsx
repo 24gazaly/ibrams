@@ -744,10 +744,10 @@ export default function StudentServiceHubPage() {
             <ArrowLeft className="w-4 h-4" /> Kembali ke Portofolio
           </Link>
           <Link
-            href="/smart-umkm"
+            href="/resq-id"
             className="px-8 py-4 bg-[#1E88E5] text-white text-label-caps font-label-caps uppercase tracking-wider hover:bg-primary-container hover:text-on-surface transition-colors flex items-center gap-2"
           >
-            Proyek Selanjutnya: SmartUMKM <ArrowRight className="w-4 h-4" />
+            Proyek Selanjutnya: RESQ.ID <ArrowRight className="w-4 h-4" />
           </Link>
         </footer>
       </main>
