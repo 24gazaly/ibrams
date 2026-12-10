@@ -22,8 +22,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "Alghazaly Ibhram Santoso - Portofolio",
-  description: "Portofolio UI/UX Researcher & Frontend Developer - Alghazaly Ibhram Santoso",
-  keywords: ["UI/UX", "Frontend Developer", "Portfolio", "Alghazaly Ibhram Santoso", "Web Development"],
+  description: "Portofolio UI/UX Designer & Social Media Specialist - Alghazaly Ibhram Santoso",
+  keywords: [
+    "UI/UX Designer",
+    "Social Media Specialist",
+    "UI/UX Design",
+    "Social Media Strategy",
+    "Content Planning",
+    "Portfolio",
+    "Alghazaly Ibhram Santoso",
+  ],
   authors: [{ name: "Alghazaly Ibhram Santoso" }],
 };
 

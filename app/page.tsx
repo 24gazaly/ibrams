@@ -31,12 +31,12 @@ export default function Home() {
         <section className="reveal relative pt-20 md:pt-32 pb-24 md:pb-36 grid grid-cols-1 md:grid-cols-12 gap-gutter items-center grid-guide-b">
           <div className="md:col-span-7 flex flex-col items-start gap-8 z-10">
             <h1 className="font-display-xl text-5xl sm:text-6xl md:text-display-xl text-on-surface leading-none tracking-tighter">
-              Merancang pengalaman digital.<br />
-              <span className="text-outline">Membangun antarmuka yang efisien.</span>
+              UI/UX Designer &amp;<br />
+              <span className="text-outline">Social Media Specialist</span>
             </h1>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-              UI/UX Researcher &amp; Frontend Developer yang berfokus menciptakan pengalaman digital yang intuitif, jelas,
-              dan mudah digunakan. Menggabungkan riset mendalam dengan presisi teknis.
+              Berfokus pada perancangan pengalaman digital yang intuitif serta pengembangan strategi media sosial dan
+              konten kreatif yang relevan.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mt-4 w-full sm:w-auto">
               <Link
@@ -80,32 +80,33 @@ export default function Home() {
               <div className="flex items-center gap-4">
                 <span className="font-mono-label text-mono-label text-on-surface w-8">01</span>
                 <span className="border border-outline/20 px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface">
-                  Desain UI/UX
+                  UI/UX Design
                 </span>
               </div>
               <div className="flex items-center gap-4">
                 <span className="font-mono-label text-mono-label text-on-surface w-8">02</span>
                 <span className="border border-outline/20 px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface">
-                  Riset
+                  Social Media Strategy
                 </span>
               </div>
               <div className="flex items-center gap-4">
                 <span className="font-mono-label text-mono-label text-on-surface w-8">03</span>
                 <span className="border border-outline/20 px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface">
-                  Frontend
+                  Content Planning &amp; Creation
                 </span>
               </div>
             </div>
           </div>
           <div className="md:col-span-7 md:col-start-6 flex flex-col justify-center">
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-6">
-              Saya percaya bahwa desain terbaik adalah desain yang terasa alami dan intuitif. Hasil dari riset mendalam,
-              pemecahan masalah dengan empati, serta eksekusi yang presisi. Pendekatan saya berfokus pada memahami struktur
-              antarmuka secara mendalam sebelum menerapkan lapisan visual.
+              Sebagai UI/UX Designer dan Social Media Specialist, saya berfokus pada perancangan pengalaman digital yang
+              intuitif, fungsional, dan berorientasi pada kebutuhan pengguna, sekaligus mengembangkan komunikasi digital
+              yang relevan bagi audiens.
             </p>
             <p className="font-body-lg text-body-lg text-on-surface-variant">
-              Baik saat memetakan alur pengguna maupun merancang arsitektur kode frontend yang bersih, tujuannya tetap sama:
-              membangun produk digital yang mempermudah pengguna.
+              Baik saat merancang alur interaksi dan antarmuka produk maupun menyusun strategi konten, content planning,
+              dan pengelolaan media sosial, tujuannya tetap sama: menghadirkan pengalaman yang jelas, menarik, dan
+              berdampak.
             </p>
           </div>
         </section>
@@ -115,7 +116,7 @@ export default function Home() {
           <div className="reveal mb-16 md:mb-24">
             <h2 className="font-headline-lg text-4xl md:text-headline-lg text-on-surface">Karya Pilihan</h2>
             <p className="font-mono-label text-mono-label text-outline mt-2 uppercase tracking-widest">
-              Studi Kasus &amp; Proyek
+              Studi Kasus UI/UX Design &amp; Proyek
             </p>
           </div>
           <div className="flex flex-col gap-24 md:gap-32">

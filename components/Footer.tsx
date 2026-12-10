@@ -30,8 +30,8 @@ export default function Footer() {
         </div>
         <div className="flex flex-col gap-2">
           <span className="font-mono-label text-mono-label text-outline mb-2">Peran</span>
-          <span className="text-on-surface-variant hover:text-primary transition-colors text-sm">UI/UX Researcher</span>
-          <span className="text-on-surface-variant hover:text-primary transition-colors text-sm">Frontend Developer</span>
+          <span className="text-on-surface-variant hover:text-primary transition-colors text-sm">UI/UX Designer</span>
+          <span className="text-on-surface-variant hover:text-primary transition-colors text-sm">Social Media Specialist</span>
         </div>
         <div className="flex flex-col gap-2">
           <span className="font-mono-label text-mono-label text-outline mb-2">Pendidikan</span>
