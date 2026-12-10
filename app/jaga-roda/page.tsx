@@ -15,10 +15,10 @@ import {
   Layers,
   PenTool,
   Image as ImageIcon,
-  FileText,
   CheckCircle2,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
+import JagaRodaWireframes from "@/components/jaga-roda/JagaRodaWireframes";
 
 export const metadata: Metadata = {
   title: "Jaga Roda — Case Study | Alghazaly Ibhram Santoso",
@@ -453,17 +453,17 @@ export default function JagaRodaPage() {
             ))}
           </div>
 
-          {/* Information Architecture & Wireframe Placeholder */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          {/* Information Architecture & Low-Fidelity Wireframes (Derived from Hi-Fi) */}
+          <div className="flex flex-col gap-8">
             {/* IA Modules visible in dashboard */}
-            <div className="lg:col-span-5 border border-outline/20 bg-surface p-6 flex flex-col gap-4">
+            <div className="border border-outline/20 bg-surface p-6 flex flex-col gap-4">
               <div className="flex items-center gap-2">
                 <Layers className="w-4 h-4 text-[#00897B]" aria-hidden="true" />
                 <h3 className="font-headline-md text-lg font-bold text-on-surface">
                   Information Architecture (Dari Desain Dashboard)
                 </h3>
               </div>
-              <div className="grid grid-cols-2 gap-2.5 text-xs font-medium">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs font-medium">
                 {[
                   "Dashboard",
                   "Pemesanan",
@@ -481,17 +481,17 @@ export default function JagaRodaPage() {
               </div>
             </div>
 
-            {/* Wireframe Placeholder */}
-            <div className="lg:col-span-7 border-2 border-dashed border-outline/40 bg-surface-container-low p-8 flex flex-col items-center justify-center text-center gap-3 min-h-[240px]">
-              <FileText className="w-8 h-8 text-outline" aria-hidden="true" />
-              <span className="font-mono-label text-xs uppercase tracking-wider text-on-surface font-semibold">
-                Placeholder — Wireframe &amp; User Flow Diagram
-              </span>
-              <p className="text-xs text-on-surface-variant max-w-md leading-relaxed">
-                Slot ini disiapkan untuk gambar wireframe low-fidelity dan diagram user flow Jaga Roda. Simpan gambar
-                ke <code className="text-on-surface">public/image/jaga-roda/wireframe.png</code> untuk menampilkannya
-                di sini.
-              </p>
+            {/* Low-Fidelity Wireframes built from Hi-Fi */}
+            <div className="flex flex-col gap-4">
+              <div>
+                <span className="font-mono-label text-xs text-[#00897B] uppercase tracking-wider font-semibold">
+                  Low-Fidelity Wireframe (Derived from Hi-Fi Design)
+                </span>
+                <h3 className="font-headline-md text-2xl font-bold text-on-surface mt-1">
+                  Struktur Wireframe Dashboard Web &amp; Tampilan Mobile
+                </h3>
+              </div>
+              <JagaRodaWireframes />
             </div>
           </div>
         </section>
