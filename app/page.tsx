@@ -211,6 +211,48 @@ export default function Home() {
                 </div>
               </div>
             </article>
+
+            {/* Project 03: Jaga Roda */}
+            <Link
+              href="/jaga-roda"
+              className="reveal group block focus-visible:outline-2 focus-visible:outline-[#00897B]"
+            >
+              <article className="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+                <div className="md:col-span-7 flex justify-center items-center">
+                  <div className="relative w-full border border-outline/20 bg-surface p-6 md:p-10 overflow-hidden flex justify-center items-center group-hover:border-[#00897B]/60 transition-colors duration-300">
+                    <div
+                      className="absolute inset-x-0 bottom-0 h-1.5 bg-gradient-to-r from-[#0F2640] via-[#00897B] to-[#C4E538]"
+                      aria-hidden="true"
+                    />
+                    <div className="relative z-10 w-full max-w-sm shadow-2xl border border-outline/15 overflow-hidden bg-[#0F2640]">
+                      <Image
+                        className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                        alt="Poster dan mockup aplikasi Jaga Roda untuk pengelolaan rental kendaraan"
+                        src="/image/jaga-roda/flayer-a4-jagaroda.jpg"
+                        width={723}
+                        height={1024}
+                        sizes="(max-width: 768px) 90vw, 384px"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="md:col-span-4 md:col-start-9 flex flex-col items-start mt-6 md:mt-0">
+                  <span className="font-mono-label text-mono-label text-outline mb-4 border-b border-outline/20 pb-2 w-full">
+                    03 — UI/UX Design · Vehicle Rental Management
+                  </span>
+                  <h3 className="font-headline-md text-headline-md text-on-surface mb-4 group-hover:text-[#00897B] transition-colors">
+                    Jaga Roda
+                  </h3>
+                  <p className="font-body-md text-body-md text-on-surface-variant mb-8">
+                    Konsep aplikasi digital untuk membantu pemilik usaha rental kendaraan mengelola data armada,
+                    kalender pemesanan, jadwal sewa, servis, dan transaksi dalam satu platform terstruktur.
+                  </p>
+                  <span className="inline-flex items-center gap-2 text-on-surface font-label-caps text-label-caps uppercase group-hover:text-[#00897B] transition-colors border-b border-on-surface group-hover:border-[#00897B] pb-1">
+                    Baca Studi Kasus <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+                  </span>
+                </div>
+              </article>
+            </Link>
           </div>
         </section>
 
