@@ -70,7 +70,194 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 2. About Section */}
+        {/* 2. Portfolio Selection / Specialization Section */}
+        <section
+          className="reveal py-20 md:py-28 grid-guide-b relative z-10"
+          id="specializations"
+          aria-labelledby="specializations-heading"
+        >
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+              <span className="font-mono-label text-mono-label text-outline uppercase tracking-widest border border-outline/20 px-3 py-1 inline-block mb-4">
+                Choose Specialization
+              </span>
+              <h2
+                id="specializations-heading"
+                className="font-headline-lg text-3xl sm:text-4xl md:text-5xl text-on-surface"
+              >
+                Two Focused Disciplines
+              </h2>
+            </div>
+            <p className="font-body-md text-body-md text-on-surface-variant max-w-md">
+              Dua bidang keahlian yang berbeda dalam satu portofolio personal—pilih fokus yang ingin Anda jelajahi lebih dalam.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {/* Specialization 1: UI/UX Design */}
+            <article className="group border border-outline/20 bg-surface flex flex-col justify-between transition-all duration-300 hover:border-primary hover:shadow-[0_18px_42px_rgba(26,28,28,0.06)]">
+              <div>
+                {/* Visual Preview 1: UI/UX Interface Composition */}
+                <div className="relative h-72 sm:h-80 bg-surface-container-low border-b border-outline/15 p-6 overflow-hidden flex items-center justify-center">
+                  <div
+                    className="absolute inset-0 opacity-40 pointer-events-none"
+                    style={{
+                      backgroundImage:
+                        "radial-gradient(circle at 1px 1px, rgba(57,100,118,0.22) 1px, transparent 0)",
+                      backgroundSize: "18px 18px",
+                    }}
+                    aria-hidden="true"
+                  />
+                  <div className="relative z-10 flex items-end justify-center gap-4 translate-y-3 group-hover:translate-y-1 transition-transform duration-500">
+                    <div className="w-32 sm:w-36 rounded-2xl border-4 border-[#1a1c1c] bg-[#1a1c1c] shadow-xl overflow-hidden -rotate-3">
+                      <Image
+                        src="/image/ssh_mobile_ui.png"
+                        alt="Pratinjau antarmuka Student Service Hub"
+                        width={220}
+                        height={440}
+                        className="w-full h-auto object-cover"
+                      />
+                    </div>
+                    <div className="w-36 sm:w-40 rounded-2xl border-4 border-[#1a1c1c] bg-[#1a1c1c] shadow-2xl overflow-hidden rotate-2">
+                      <Image
+                        src="/image/resq-id/home-screen.jpg"
+                        alt="Pratinjau antarmuka RESQ.ID"
+                        width={240}
+                        height={520}
+                        className="w-full h-auto object-cover"
+                      />
+                    </div>
+                  </div>
+                  <span className="absolute top-4 left-4 bg-surface/95 border border-outline/20 px-3 py-1 font-mono-label text-[11px] uppercase tracking-wider text-primary">
+                    01 · Product &amp; Interface Systems
+                  </span>
+                </div>
+
+                {/* Card Copy */}
+                <div className="p-7 sm:p-9 pb-6">
+                  <h3 className="font-headline-md text-2xl sm:text-3xl text-on-surface font-bold mb-3">
+                    UI/UX Design
+                  </h3>
+                  <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+                    Designing intuitive digital experiences through research,
+                    creativity, and user-centered solutions.
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      "Product Design",
+                      "User Research",
+                      "User Flow",
+                      "Wireframing",
+                      "Prototyping",
+                      "Interface Design",
+                    ].map((tag) => (
+                      <span
+                        key={tag}
+                        className="font-mono-label text-[11px] uppercase tracking-wider bg-surface-container-low border border-outline/15 px-2.5 py-1 text-on-surface-variant"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div className="px-7 sm:px-9 pb-8 pt-2">
+                <Link
+                  href="/ui-ux"
+                  className="inline-flex items-center gap-2.5 bg-on-surface text-surface px-6 py-3.5 font-label-caps text-xs uppercase tracking-wider hover:bg-primary transition-colors"
+                >
+                  Explore UI/UX Portfolio
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </article>
+
+            {/* Specialization 2: Social Media Specialist */}
+            <article className="group border border-outline/20 bg-surface flex flex-col justify-between transition-all duration-300 hover:border-[#8B1E2D] hover:shadow-[0_18px_42px_rgba(26,28,28,0.08)]">
+              <div>
+                {/* Visual Preview 2: Knock1 Instagram Creative Frame */}
+                <div className="relative h-72 sm:h-80 bg-[#141616] border-b border-outline/15 p-6 overflow-hidden flex items-center justify-center">
+                  <div
+                    className="absolute inset-0 opacity-20 pointer-events-none"
+                    style={{
+                      backgroundImage:
+                        "linear-gradient(to right, rgba(255,255,255,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.12) 1px, transparent 1px)",
+                      backgroundSize: "24px 24px",
+                    }}
+                    aria-hidden="true"
+                  />
+                  <div className="relative z-10 flex items-center gap-5">
+                    <div className="w-44 sm:w-48 aspect-[4/5] border border-white/20 bg-[#7D1416] shadow-2xl overflow-hidden group-hover:scale-[1.02] transition-transform duration-500">
+                      <Image
+                        src="/image/social-media/knock1.png"
+                        alt="Pratinjau konten Instagram Social Media Specialist Zaly Project Knock Knock"
+                        width={1080}
+                        height={1350}
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                    <div className="hidden sm:flex flex-col gap-2.5 text-white max-w-[160px]">
+                      <span className="bg-[#B7FF3C] text-[#141616] font-mono-label text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 w-max">
+                        Instagram Carousel
+                      </span>
+                      <p className="text-xs text-white/80 leading-relaxed">
+                        Creative direction, 4:5 visual storytelling, &amp; interactive hook strategy.
+                      </p>
+                      <span className="font-mono-label text-[11px] text-white/60">
+                        @alghazalyibhram_
+                      </span>
+                    </div>
+                  </div>
+                  <span className="absolute top-4 left-4 bg-[#141616]/90 border border-white/20 px-3 py-1 font-mono-label text-[11px] uppercase tracking-wider text-[#B7FF3C]">
+                    02 · Creative Content &amp; Strategy
+                  </span>
+                </div>
+
+                {/* Card Copy */}
+                <div className="p-7 sm:p-9 pb-6">
+                  <h3 className="font-headline-md text-2xl sm:text-3xl text-on-surface font-bold mb-3">
+                    Social Media Specialist
+                  </h3>
+                  <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-6">
+                    Creating engaging digital content and developing creative
+                    social media strategies that connect brands with their
+                    audiences.
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      "Social Media Content",
+                      "Content Planning",
+                      "Creative Direction",
+                      "Content Strategy",
+                      "Copywriting",
+                      "Visual Communication",
+                    ].map((tag) => (
+                      <span
+                        key={tag}
+                        className="font-mono-label text-[11px] uppercase tracking-wider bg-surface-container-low border border-outline/15 px-2.5 py-1 text-on-surface-variant"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div className="px-7 sm:px-9 pb-8 pt-2">
+                <Link
+                  href="/social-media"
+                  className="inline-flex items-center gap-2.5 bg-[#141616] text-white px-6 py-3.5 font-label-caps text-xs uppercase tracking-wider hover:bg-[#8B1E2D] transition-colors"
+                >
+                  Explore Social Media Portfolio
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        {/* 3. About Section */}
         <section className="reveal py-20 md:py-32 grid grid-cols-1 md:grid-cols-12 gap-gutter grid-guide-b" id="about">
           <div className="md:col-span-4 flex flex-col gap-12">
             <h2 className="font-headline-lg text-4xl md:text-headline-lg text-on-surface leading-tight">
@@ -111,13 +298,29 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 3. Selected Works */}
+        {/* 4. Selected Works */}
         <section className="py-20 md:py-32" id="works">
-          <div className="reveal mb-16 md:mb-24">
-            <h2 className="font-headline-lg text-4xl md:text-headline-lg text-on-surface">Karya Pilihan</h2>
-            <p className="font-mono-label text-mono-label text-outline mt-2 uppercase tracking-widest">
-              Studi Kasus UI/UX Design &amp; Proyek
-            </p>
+          <div className="reveal mb-16 md:mb-24 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+            <div>
+              <h2 className="font-headline-lg text-4xl md:text-headline-lg text-on-surface">Karya Pilihan</h2>
+              <p className="font-mono-label text-mono-label text-outline mt-2 uppercase tracking-widest">
+                Studi Kasus UI/UX Design &amp; Proyek
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/ui-ux"
+                className="font-label-caps text-xs uppercase tracking-wider border border-outline/30 px-4 py-2 text-on-surface hover:border-primary hover:text-primary transition-colors"
+              >
+                Semua Karya UI/UX
+              </Link>
+              <Link
+                href="/social-media"
+                className="font-label-caps text-xs uppercase tracking-wider border border-outline/30 px-4 py-2 text-on-surface hover:border-[#8B1E2D] hover:text-[#8B1E2D] transition-colors"
+              >
+                Galeri Social Media
+              </Link>
+            </div>
           </div>
           <div className="flex flex-col gap-24 md:gap-32">
             {/* Project 01: Student Service Hub */}
